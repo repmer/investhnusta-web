@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priemyselný park Hnúšťa</title>
+<meta name="claude:search" content="Návrh novej webovej stránky priemyselného parku pre investorov. Ponuka výrobných hál, administratívnej budovy a voľného pozemku s kartami objektov, prípojkami, lokalitou, videom, históriou a kontaktným formulárom. Tmavomodrý priemyselný dizajn s medeným akcentom, prepínač piatich jazykov. Investičná stránka, industrial park website.">
+<meta name="description" content="Priemyselný park Hnúšťa – výrobné haly, administratíva a voľná plocha na Slovensku. Siete s veľkou kapacitou, stavebné povolenie na úpravu hál do 30 dní, mesto ako jediný vlastník.">
+<meta property="og:title" content="Priemyselný park Hnúšťa">
+<meta property="og:description" content="Výrobné haly pripravené na vašu investíciu. 63 685 m², 13,5 MVA, povolenie do 30 dní.">
+<meta property="og:image" content="img/hero-dron.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#obsah" data-i18n="skip">Preskočiť na obsah</a>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="img/erb.gif" alt="Erb mesta Hnúšťa" onerror="this.outerHTML='&lt;span class=&quot;brand-erb&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;'">
+      <span><b>Invest Hnúšťa</b><small data-i18n="brand_sub">Mestská investičná spoločnosť Hnúšťa</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hlavná navigácia">
+      <a href="#objekty" data-i18n="nav_objects">Objekty</a>
+      <a href="#infrastruktura" data-i18n="nav_infra">Infraštruktúra</a>
+      <a href="#lokalita" data-i18n="nav_location">Lokalita</a>
+      <a href="#preco" data-i18n="nav_why">Prečo Hnúšťa</a>
+      <a href="#historia" data-i18n="nav_history">História</a>
+      <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Jazyk / Language" id="langs"></div>
+    <a class="btn btn-primary btn-visit" href="#kontakt" data-i18n="cta_visit">Dohodnúť obhliadku</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menu</button>
+  </div>
+</header>
+
+<main id="obsah">
+<section class="hero" id="top">
+  <div class="hero-media"><img src="img/hero-dron.jpg" alt="" onerror="this.remove()"></div>
+  <div class="wrap">
+    <span class="kicker" data-i18n="hero_eyebrow">Priemyselný park Hnúšťa · Slovensko</span>
+    <h1 data-i18n="hero_title">Výrobné haly pripravené na vašu investíciu</h1>
+    <p class="lead" data-i18n="hero_lead">Mestský areál s halami, administratívou a voľnou plochou, so sieťami veľkých kapacít a stavebným povolením na úpravu hál do 30 dní.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#objekty" data-i18n="hero_cta_objects">Pozrieť objekty</a>
+      <a class="btn btn-ghost" href="#kontakt" data-i18n="cta_visit">Dohodnúť obhliadku</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>63 685<small>m²</small></b><span data-i18n="stat_area">celková plocha areálu</span></div>
+      <div class="stat"><b>13,5<small>MVA</small></b><span data-i18n="stat_power">inštalovaný elektrický príkon</span></div>
+      <div class="stat"><b data-i18n="stat_permit_val">30 dní</b><span data-i18n="stat_permit">na stavebné povolenie úpravy hál</span></div>
+      <div class="stat"><b id="statCount">7</b><span data-i18n="stat_objects">objektov a plôch v ponuke</span></div>
+    </div>
+    <p class="credit" data-i18n="photo_credit">Letecké snímky: Imrich Garlaty</p>
+  </div>
+</section>
+
+<section class="sec" id="objekty">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="objects_kicker">Ponuka</span>
+      <h2 data-i18n="objects_title">Objekty v ponuke</h2>
+      <p class="lead" data-i18n="objects_lead">Kliknite na objekt a zobrazíte plochy, výšky, podlažia a prípojky.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec dark" id="infrastruktura">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="infra_kicker">Infraštruktúra</span>
+      <h2 data-i18n="infra_title">Siete s veľkou kapacitou</h2>
+      <p class="lead" data-i18n="infra_lead">Areál je napojený na všetky siete.</p>
+    </div>
+    <div class="utils">
+      <div class="util"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3 data-i18n="u_el">Elektrina</h3><b>13,5 MVA</b><p data-i18n="u_el_note">napojenie 22 kV</p></div>
+      <div class="util"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-4 1-6 2-9z"/></svg><h3 data-i18n="u_gas">Zemný plyn</h3><b>1 115 m³/h</b><p data-i18n="u_gas_note">vlastná prípojka</p></div>
+      <div class="util"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg><h3 data-i18n="u_water">Voda</h3><b>2,72 l/s</b><p data-i18n="u_water_note">vlastná prípojka, recirkulačná stanica a rezervoár 1 000 m³</p></div>
+      <div class="util"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg><h3 data-i18n="u_sewer">Kanalizácia</h3><b data-i18n="u_sewer_val">delená</b><p data-i18n="u_sewer_note">dažďová a splašková, napojená na priemyselnú ČOV</p></div>
+      <div class="util"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12zM9 21v-6h6v6"/></svg><h3 data-i18n="u_heat">Teplo</h3><b data-i18n="u_heat_val">kotolňa</b><p data-i18n="u_heat_note">centrálna kotolňa priamo v areáli</p></div>
+    </div>
+    <div class="split">
+      <h3 data-i18n="split_title">Využitie areálu</h3>
+      <div class="split-bar" aria-hidden="true"><i style="width:90%"></i><i style="width:10%"></i></div>
+      <div class="split-legend"><span><b>90 %</b> <em data-i18n="split_prod" style="font-style:normal">výroba a sklady</em></span><span><b>10 %</b> <em data-i18n="split_adm" style="font-style:normal">administratíva</em></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="lokalita">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="loc_kicker">Lokalita</span>
+      <h2 data-i18n="loc_title">Medzi Zvolenom, Košicami a Budapešťou</h2>
+      <p class="lead" data-i18n="loc_lead">Hnúšťa leží v údolí Rimavy na juhu stredného Slovenska.</p>
+    </div>
+    <div class="loc">
+      <div class="dist">
+        <div>
+          <h3 data-i18n="loc_roads">Diaľnice</h3>
+          <div class="row"><span data-i18n="road_zv">Zvolen – napojenie na R1 / D1</span><b>80 km</b><div class="bar"><i style="width:43%"></i></div></div>
+          <div class="row"><span data-i18n="road_mi">Miškovec – diaľnica M3 (HU)</span><b>106 km</b><div class="bar"><i style="width:57%"></i></div></div>
+          <div class="row"><span data-i18n="road_ha">Hatvan – diaľnica M3 (HU)</span><b>135 km</b><div class="bar"><i style="width:73%"></i></div></div>
+        </div>
+        <div>
+          <h3 data-i18n="loc_air">Letiská</h3>
+          <div class="row"><span data-i18n="air_sl">Sliač</span><b>85 km</b><div class="bar"><i style="width:46%"></i></div></div>
+          <div class="row"><span data-i18n="air_ke">Košice</span><b>150 km</b><div class="bar"><i style="width:81%"></i></div></div>
+          <div class="row"><span data-i18n="air_bu">Budapešť</span><b>185 km</b><div class="bar"><i style="width:100%"></i></div></div>
+        </div>
+      </div>
+      <figure class="map-card" style="margin:0">
+        <div class="ph"><img src="img/foto_orto_air.jpg" alt="Ortofotomapa areálu" onerror="this.parentNode.classList.add('noimg')"><div class="fallback"><span data-i18n="loc_ortho">Ortofotomapa areálu</span><b>N</b></div></div>
+        <footer><span data-i18n="loc_ortho">Ortofotomapa areálu</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Hlavn%C3%A1+941%2C+981+01+Hn%C3%BA%C5%A1%C5%A5a" target="_blank" rel="noopener" data-i18n="loc_map">Otvoriť v Mapách Google</a></footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preco" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="why_kicker">Výhody</span>
+      <h2 data-i18n="why_title">Prečo investovať v Hnúšti</h2>
+    </div>
+    <div class="why">
+      <article><span class="n">01</span><h3 data-i18n="w1_t">Povolenie do 30 dní</h3><p data-i18n="w1_d"></p></article>
+      <article><span class="n">02</span><h3 data-i18n="w2_t">Jeden partner</h3><p data-i18n="w2_d"></p></article>
+      <article><span class="n">03</span><h3 data-i18n="w3_t">Podpora v každom kroku</h3><p data-i18n="w3_d"></p></article>
+      <article><span class="n">04</span><h3 data-i18n="w4_t">Dostupná pracovná sila</h3><p data-i18n="w4_d"></p></article>
+      <article><span class="n">05</span><h3 data-i18n="w5_t">Priemyselná tradícia</h3><p data-i18n="w5_d"></p></article>
+      <article><span class="n">06</span><h3 data-i18n="w6_t">Pripravené územie</h3><p data-i18n="w6_d"></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="video">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="video_kicker">Video</span>
+      <h2 data-i18n="video_title">Areál vo videu</h2>
+    </div>
+    <div class="video" id="videoBox">
+      <div class="fallback"></div>
+      <button class="play" id="playBtn" type="button"><i></i><span data-i18n="video_play">Prehrať video</span></button>
+      <div class="video-note" id="videoNote" data-i18n="video_year">Zábery areálu z roku 2020</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="firmy" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="firms_kicker">Investori</span>
+      <h2 data-i18n="firms_title">Firmy, ktoré tu už vyrábajú</h2>
+    </div>
+    <div class="firms">
+      <div class="firm"><h3>YURA ELTEC</h3><p data-i18n="f_yura"></p></div>
+      <div class="firm"><h3>MAJK</h3><p data-i18n="f_majk"></p></div>
+      <div class="firm"><h3>VERSACO</h3><p data-i18n="f_versaco"></p></div>
+      <div class="firm"><h3>Bio CON1</h3><p data-i18n="f_biocon"></p></div>
+      <div class="firm"><h3>Rimavská energetická</h3><p data-i18n="f_rimen"></p></div>
+      <div class="firm"><h3>FANTASTIC</h3><p data-i18n="f_fant"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="historia">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker" data-i18n="hist_kicker">História</span>
+      <h2 data-i18n="hist_title">Priemysel tu má korene od roku 1881</h2>
+    </div>
+    <ol class="timeline">
+      <li><b>1881</b><p data-i18n="h1881"></p></li>
+      <li><b>1883</b><p data-i18n="h1883"></p></li>
+      <li><b>1924</b><p data-i18n="h1924"></p></li>
+      <li><b>1948</b><p data-i18n="h1948"></p></li>
+      <li><b>1992</b><p data-i18n="h1992"></p></li>
+      <li><b>2007</b><p data-i18n="h2007"></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="kontakt" style="padding-top:0">
+  <div class="wrap contact">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="kicker" data-i18n="contact_kicker">Kontakt</span>
+        <h2 data-i18n="contact_title">Dohodnite si obhliadku</h2>
+        <p class="lead" data-i18n="contact_lead">Ozvite sa nám.</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <h3>Ing. Miroslav Porubiak</h3>
+          <p class="role" data-i18n="role_ceo">konateľ, Mestská investičná spoločnosť Hnúšťa s.r.o.</p>
+          <a href="tel:+421910932098" class="num">+421 910 932 098</a>
+          <a href="mailto:porubiak.miroslav71@gmail.com">porubiak.miroslav71@gmail.com</a>
+        </div>
+        <div class="person">
+          <h3>PhDr. Roman Lebeda</h3>
+          <p class="role" data-i18n="role_mayor">primátor mesta Hnúšťa</p>
+          <a href="tel:+421472028811" class="num">+421 47 202 8811</a>
+          <a href="mailto:primator@hnusta.sk">primator@hnusta.sk</a>
+        </div>
+      </div>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label><span data-i18n="f_name">Meno a priezvisko</span><input id="f-name" name="name" autocomplete="name"></label>
+      <label><span data-i18n="f_company">Spoločnosť</span><input id="f-company" name="company" autocomplete="organization"></label>
+      <label><span data-i18n="f_email">E-mail</span><input id="f-email" name="email" type="email" autocomplete="email"></label>
+      <label><span data-i18n="f_phone">Telefón</span><input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+      <label class="full"><span data-i18n="f_interest">Mám záujem o</span><select id="f-interest" name="interest"></select></label>
+      <label class="full"><span data-i18n="f_msg">Správa</span><textarea id="f-msg" name="message" data-i18n-ph="f_msg_ph"></textarea></label>
+      <div class="full"><button class="btn btn-primary" type="submit" data-i18n="f_send">Odoslať dopyt</button></div>
+      <p class="msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <b data-i18n="foot_company">Mestská investičná spoločnosť Hnúšťa s.r.o.</b>
+      <p>Francisciho 74, 981 01 Hnúšťa, Slovensko</p>
+      <p class="num">IČO 43 794 408 · DIČ 20224753345 · IČ DPH SK20224753345</p>
+      <p data-i18n="foot_reg">Zapísaná v OR Okresného súdu Banská Bystrica, oddiel Sro, vložka č. 13840/S</p>
+    </div>
+    <div>
+      <b data-i18n="foot_owner">100 % vlastník: mesto Hnúšťa</b>
+      <p><a href="https://www.hnusta.sk" target="_blank" rel="noopener" data-i18n="foot_city">Oficiálna stránka mesta</a></p>
+      <p><a href="https://www.investhnusta.sk/info.php" target="_blank" rel="noopener" data-i18n="foot_disclosure">Zverejňovanie zmlúv a faktúr</a></p>
+    </div>
+    <div>
+      <b data-i18n="nav_contact">Kontakt</b>
+      <p class="num"><a href="tel:+421910932098">+421 910 932 098</a></p>
+      <p><a href="mailto:primator@hnusta.sk">primator@hnusta.sk</a></p>
+    </div>
+    <p class="eu" data-i18n="foot_eu">Rozvoj areálu bol podporený z fondov Európskej únie.</p>
+  </div>
+</footer>
+
+<dialog class="detail" id="detail" aria-labelledby="d-title"></dialog>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
