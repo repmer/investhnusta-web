@@ -1,7 +1,7 @@
 # Priemyselný park Hnúšťa – nový web (investhnusta.sk)
 
-
 **Živý náhľad:** https://repmer.github.io/investhnusta-web/
+
 Návrh novej stránky pre investorov, ktorú prevádzkuje Mestská investičná spoločnosť Hnúšťa s.r.o.
 Statický web bez databázy a bez PHP: nahrá sa na akýkoľvek hosting (Webglobe, Websupport).
 
